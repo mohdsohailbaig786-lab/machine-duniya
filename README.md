@@ -19,7 +19,7 @@ Open `index.html` in a modern browser, or use the GitHub Pages deployment. All U
 - Add motors, small or large gears, weights and levers from the palette.
 - Drag parts on the grid. Nearby gear rims snap together.
 - The inspector sets size, rotation and color for the selected part.
-- Belt: tap two wheels. Connections follow their wheel positions and sizes. To reposition, resize or rotate a belt assembly, edit its wheels. Belts are not independent rigid parts.
+- Belt: tap two wheels. Select a belt from the part list or tap its span. Drag to move both wheels together; Size changes its span, Rotation turns it around the first wheel, and Part color recolors it. Belts stay connected to their wheels.
 - Winch: tap a wheel, then a weight below it. Negative wheel speed lifts the load.
 - Use the part selector if a part is difficult to tap on a small screen.
 - Switch among midnight, neon and copper themes.
